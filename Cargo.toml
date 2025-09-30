@@ -23,6 +23,9 @@ include = [
     "examples/**/*.rs"
 ]
 
+[lib]
+crate-type = ["lib", "dylib"]
+
 [workspace]
 members = ["impl"]
 
